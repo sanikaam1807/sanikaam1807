@@ -30,9 +30,7 @@ I'm a passionate student who loves learning new technologies, building creative 
 
 \<p>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sanikaam1807&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sanikaam1807\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
----
-
-## 🌐 Connect With Me
+--
 
 ## 🌐 Connect With Me
 
