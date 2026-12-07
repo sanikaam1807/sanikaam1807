@@ -1,17 +1,45 @@
-## Hi there 👋
+# 👋 Hi, I'm Sanika!
 
-<!--
-**sanikaam1807/sanikaam1807** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Student | Aspiring Web Developer | Tech Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 🚀
 
-- 🔭 I’m currently a student  ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-![LOGO]("https://github.com/sanikaam1807/chatbot/raw/main/logo")
+I'm a passionate student who loves learning new technologies, building creative projects, and exploring the world of web development.
+
+- 🌱 Currently learning **Web Development**
+- 💻 Interested in **Frontend Development**
+- 🔭 Working on improving my coding skills
+- 🎯 Goal: Become a skilled Software Developer
+- ⚡ Fun fact: I love turning ideas into reality through code!
+
+---
+
+## 🛠️ Tech Stack
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,git,github,vscode)" /> \</p>
+
+---
+
+## 📊 GitHub Statistics
+
+\<p>   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sanikaam1807&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sanikaam1807\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=sanikaam1807&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=sanikaam1807\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 📈 Most Used Languages
+
+\<p>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sanikaam1807&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sanikaam1807\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p>   \<a href="[https://github.com/sanikaam1807](https://github.com/sanikaam1807)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+---
+
+### ✨ Thanks for visiting my profile!
+
+⭐ Feel free to explore my repositories and follow my coding journey.
+
+**"Code. Learn. Build. Repeat."** 🚀
